@@ -1,1 +1,0 @@
-Information about the player table.
