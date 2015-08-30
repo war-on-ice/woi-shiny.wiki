@@ -83,6 +83,10 @@ score.diff.cat| score situation
 ## loc.section
 Danger 1 = Low danger, 2 = Medium danger, 3 = High danger
 
+Here is an image which depicts these sections:
+
+![Location sections depiction](http://i.imgur.com/ae7EbII.png)
+
 loc.section| from shooter perspective|danger
 ---|---|---|
 0|(missing)| 0|
